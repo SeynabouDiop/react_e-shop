@@ -1,0 +1,339 @@
+/* Tablettes et petits écrans */
+@media (max-width: 1350px) {
+    .container {
+        width: 95%;
+    }
+}
+
+@media (max-width: 1200px) {
+    .slider .container .slide_swp {
+        width: 70%;
+    }
+    
+    .slider .banner_2 {
+        width: 28%;
+    }
+    
+    .product .img_product {
+        height: 150px;
+    }
+}
+
+@media (max-width: 1100px) {
+    body {
+        padding-top: 240px;
+    }
+
+    header .top-header .container {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    header .top-header .logo {
+        width: 60px;
+    }
+
+    header .top-header .search_box {
+        order: 3;
+        width: 100%;
+        margin: 10px 0 0;
+    }
+
+    header .top-header .search_box select {
+        width: 180px;
+        font-size: 14px;
+    }
+
+    header .top-header .search_box input {
+        width: calc(100% - 240px);
+    }
+
+    header .bottom_header .nav_links {
+        position: fixed;
+        top: 0;
+        left: -300px;
+        bottom: 0;
+        background: var(--white_color);
+        width: 300px;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 80px 20px 20px;
+        border-right: 1px solid var(--bg_color);
+        transition: 0.3s ease-in-out;
+        z-index: 1001;
+        box-shadow: 2px 0 10px rgba(0,0,0,0.1);
+    }
+
+    header .bottom_header .nav_links.active {
+        left: 0;
+    }
+
+    header .bottom_header .nav_links li {
+        width: 100%;
+        margin: 5px 0;
+    }
+
+    header .bottom_header .nav_links li a {
+        display: block;
+        padding: 12px 15px;
+        border-radius: 5px;
+        color: var(--color_heading);
+    }
+
+    header .bottom_header .nav_links li a:hover,
+    header .bottom_header .nav_links li.active a {
+        background: var(--main_color);
+        color: var(--white_color);
+    }
+
+    .open_menu {
+        display: block;
+        font-size: 24px;
+        cursor: pointer;
+        margin-right: 15px;
+    }
+
+    .open_menu .i {
+        color: var(--main_color);
+        border: 1px solid var(--main_color);
+        height: 40px;
+        width: 40px;
+        text-align: center;
+        line-height: 40px;
+        border-radius: 5px;
+    }
+
+    .close_menu {
+        display: block;
+        position: absolute;
+        top: 20px;
+        right: 20px;
+        font-size: 30px;
+        cursor: pointer;
+        color: var(--main_color);
+    }
+
+    header .bottom_header .category_nav {
+        width: auto;
+    }
+
+    header .bottom_header .category_nav .category_btn p {
+        font-size: 14px;
+        margin: 0 10px;
+    }
+
+    header .bottom_header .category_nav .category_btn .i:last-child {
+        display: none;
+    }
+
+    header .bottom_header nav {
+        gap: 15px;
+    }
+    
+    .login_signup.btns {
+        gap: 10px;
+    }
+    
+    .login_signup.btns .btn {
+        padding: 8px 12px;
+        font-size: 14px;
+    }
+    
+    .banner_4 .container {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+    
+    .banner_4 .container .box {
+        width: calc(50% - 8px);
+    }
+}
+
+@media (max-width: 900px) {
+    .slider .container {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .slider .container .slide_swp {
+        width: 100%;
+    }
+    
+    .slider .banner_2 {
+        width: 100%;
+    }
+    
+    .banners .banners_boxs {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+    
+    .banners .banners_boxs .box {
+        width: 100%;
+    }
+    
+    footer .container {
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+    
+    footer .container .big_row {
+        width: 100%;
+    }
+    
+    footer .container .row {
+        width: calc(50% - 15px);
+    }
+}
+
+@media (max-width: 768px) {
+    body {
+        padding-top: 160px;
+    }
+    
+    header .top-header .search_box select {
+        width: 150px;
+        font-size: 13px;
+    }
+    
+    header .top-header .search_box input {
+        width: calc(100% - 210px);
+    }
+    
+    header .top-header .search_box button {
+        width: 50px;
+    }
+    
+    header .top-header .header_icons {
+        gap: 20px;
+    }
+    
+    .banner_4 .container .box {
+        width: 100%;
+    }
+    
+    .top_slide h2 {
+        font-size: 16px;
+        padding: 8px 20px;
+    }
+    
+    .product {
+        padding: 15px;
+    }
+    
+    .product .img_product {
+        height: 120px;
+        padding: 0 10px;
+    }
+    
+    .product .icons {
+        flex-wrap: wrap;
+    }
+    
+    .product .icons .btn_add_cart {
+        font-size: 12px;
+        padding: 5px 8px;
+    }
+}
+
+@media (max-width: 600px) {
+    header .bottom_header .category_nav {
+        display: none;
+    }
+    
+    header .bottom_header .container {
+        padding: 10px 0;
+    }
+    
+    .login_signup.btns .btn {
+        padding: 6px 10px;
+        font-size: 13px;
+        gap: 5px;
+    }
+    
+    footer .container .row {
+        width: 100%;
+    }
+    
+    footer .bottom_footer .container {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+    
+    footer .bottom_footer .container .payment_img {
+        width: 200px;
+    }
+}
+
+@media (max-width: 500px) {
+    body {
+        padding-top: 150px;
+    }
+    
+    header .top-header .container {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        padding: 10px 0;
+    }
+    
+    header .top-header .logo {
+        width: 50px;
+    }
+    
+    header .top-header .header_icons {
+        gap: 15px;
+    }
+    
+    header .top-header .header_icons .icons .i {
+        font-size: 20px;
+    }
+    
+    header .top-header .search_box {
+        width: 100%;
+        order: 3;
+    }
+    
+    header .top-header .search_box select {
+        width: 120px;
+        padding-left: 5px;
+    }
+    
+    header .top-header .search_box input {
+        width: calc(100% - 170px);
+    }
+    
+    .open_menu .i {
+        height: 35px;
+        width: 35px;
+        line-height: 35px;
+        font-size: 18px;
+    }
+    
+    .login_signup.btns {
+        gap: 5px;
+    }
+    
+    .login_signup.btns .btn {
+        padding: 5px 8px;
+        font-size: 12px;
+    }
+    
+    .banner_4 .container .box {
+        padding: 10px;
+    }
+    
+    .banner_4 .container .box img {
+        width: 70px;
+    }
+    
+    .product {
+        padding: 10px;
+    }
+    
+    .product .img_product {
+        height: 100px;
+    }
+}
