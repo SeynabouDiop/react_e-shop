@@ -337,3 +337,150 @@
         height: 100px;
     }
 }
+
+/* Ajoutez à votre fichier responsive.css */
+@media (max-width: 768px) {
+    .product .img_product {
+        height: auto;
+        min-height: 100px;
+        padding: 10px;
+    }
+    
+    .product .img_product img {
+        width: 100%;
+        height: auto;
+        max-height: 120px;
+        object-fit: contain;
+    }
+    
+    .product {
+        padding: 12px;
+    }
+    
+    /* Amélioration du slider sur mobile */
+    .slide .container .mySwiper {
+        padding: 5px 0;
+    }
+    
+    .product .icons .btn_add_cart {
+        font-size: 11px;
+        padding: 4px 6px;
+    }
+    
+    .product .icons .icon_product {
+        width: 32px;
+        height: 32px;
+    }
+    
+    .product .name_product {
+        font-size: 13px;
+    }
+    
+    .price p {
+        font-size: 14px;
+    }
+    
+    .price .old_price {
+        font-size: 11px;
+    }
+}
+
+@media (max-width: 480px) {
+    .product .img_product {
+        min-height: 80px;
+    }
+    
+    .product .img_product img {
+        max-height: 80px;
+    }
+    
+    .stars .i {
+        font-size: 11px;
+    }
+}
+
+/* Amélioration des cartes produit sur mobile */
+.product {
+    transition: transform 0.2s;
+}
+
+.product:hover {
+    transform: translateY(-3px);
+}
+
+.product .img_product {
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.product .img_product img {
+    transition: transform 0.3s;
+    max-width: 100%;
+    height: auto;
+}
+
+.product:hover .img_product img {
+    transform: scale(1.05);
+}
+
+/* ✅ Overlay pour le menu mobile */
+.menu-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 998;
+}
+
+@media (max-width: 768px) {
+    .menu-overlay {
+        display: block;
+    }
+    
+    /* ✅ Animation du menu */
+    .nav_links {
+        position: fixed;
+        top: 0;
+        left: -100%;
+        width: 80%;
+        max-width: 300px;
+        height: 100vh;
+        background: white;
+        flex-direction: column;
+        padding: 80px 20px 20px;
+        transition: left 0.3s ease;
+        z-index: 999;
+        overflow-y: auto;
+    }
+    
+    .nav_links.active {
+        left: 0;
+    }
+    
+    /* ✅ Bouton fermer bien visible */
+    .close_menu {
+        position: absolute;
+        top: 20px;
+        right: 20px;
+        font-size: 28px;
+        cursor: pointer;
+        z-index: 1000;
+        padding: 10px;
+    }
+    
+    /* ✅ Liens du menu plus faciles à cliquer */
+    .nav_links li {
+        margin: 10px 0;
+    }
+    
+    .nav_links a {
+        display: block;
+        padding: 12px 15px;
+        font-size: 16px;
+    }
+}
